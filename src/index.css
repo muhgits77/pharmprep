@@ -13,98 +13,100 @@
     --popover: 0 0% 100%;
     --popover-foreground: 220 30% 15%;
 
-    --primary: 168 65% 30%;
+    --primary: 172 65% 28%;           /* Deep Professional Teal */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 35 95% 60%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;         /* Soft Blue-Gray */
+    --secondary-foreground: 220 30% 15%;
 
     --muted: 170 20% 93%;
     --muted-foreground: 220 15% 40%;
 
-    --accent: 265 70% 40%;
+    --accent: 172 65% 45%;            /* Bright Teal Accent */
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 80% 60%;
+    --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
     --border: 170 20% 88%;
     --input: 170 20% 88%;
-    --ring: 168 65% 30%;
+    --ring: 172 65% 28%;
 
-    --radius: 1rem;
+    --radius: 0.75rem;
 
-    /* Custom tokens */
-    --coral: 5 85% 43%;
-    --coral-foreground: 0 0% 100%;
-    --mint: 160 50% 32%;
-    --mint-foreground: 0 0% 100%;
-    --lavender: 265 70% 43%;
-    --lavender-foreground: 0 0% 100%;
-    --sunshine: 42 95% 45%;
-    --sunshine-foreground: 0 0% 100%;
-    --sky: 200 80% 38%;
-    --sky-foreground: 0 0% 100%;
+    /* Bluegrass Pharmacy Brand Colors */
+    --teal: 172 65% 28%;
+    --teal-foreground: 0 0% 100%;
+    --bluegrass: 217 91% 40%;         /* Kentucky Blue */
+    --bluegrass-foreground: 0 0% 100%;
+    --pharmacy-green: 158 64% 42%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(168 65% 30%), hsl(160 50% 32%));
-    --gradient-warm: linear-gradient(135deg, hsl(5 85% 43%), hsl(35 95% 50%));
-    --gradient-cool: linear-gradient(135deg, hsl(200 80% 38%), hsl(265 70% 40%));
-    --gradient-sunshine: linear-gradient(135deg, hsl(42 95% 45%), hsl(35 95% 50%));
+    --gradient-primary: linear-gradient(135deg, hsl(172 65% 28%), hsl(158 64% 42%));
+    --gradient-warm: linear-gradient(135deg, hsl(172 65% 28%), hsl(210 80% 55%));
+    --gradient-cool: linear-gradient(135deg, hsl(217 91% 40%), hsl(172 65% 45%));
 
-    --shadow-card: 0 4px 20px -4px hsl(168 65% 30% / 0.15);
-    --shadow-elevated: 0 8px 30px -6px hsl(168 65% 30% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(172 65% 28% / 0.12);
+    --shadow-elevated: 0 10px 38px -10px hsl(172 65% 28% / 0.18);
 
-    --font-display: 'Nunito', sans-serif;
-    --font-body: 'Space Grotesk', sans-serif;
+    --font-display: 'Nunito', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-primary: 172 65% 28%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 220 30% 15%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-ring: 172 65% 28%;
   }
 
   .dark {
-    --background: 220 25% 10%;
-    --foreground: 170 20% 95%;
-    --card: 220 25% 14%;
-    --card-foreground: 170 20% 95%;
-    --popover: 220 25% 14%;
-    --popover-foreground: 170 20% 95%;
-    --primary: 168 65% 38%;
+    --background: 222 22% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 22% 14%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 22% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 172 65% 45%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 35 90% 55%;
-    --secondary-foreground: 0 0% 100%;
-    --muted: 220 20% 18%;
-    --muted-foreground: 220 15% 60%;
-    --accent: 265 65% 45%;
+
+    --secondary: 215 28% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 19% 27%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 172 65% 52%;
     --accent-foreground: 0 0% 100%;
+
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 100%;
-    --border: 220 20% 22%;
-    --input: 220 20% 22%;
-    --ring: 168 65% 38%;
-    --coral: 5 80% 40%;
-    --coral-foreground: 0 0% 100%;
-    --mint: 160 45% 30%;
-    --mint-foreground: 0 0% 100%;
-    --lavender: 265 60% 42%;
-    --lavender-foreground: 0 0% 100%;
-    --sunshine: 42 85% 42%;
-    --sunshine-foreground: 0 0% 100%;
-    --sky: 200 70% 36%;
-    --sky-foreground: 0 0% 100%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
+
+    --border: 217 19% 27%;
+    --input: 217 19% 27%;
+    --ring: 172 65% 45%;
+
+    --teal: 172 65% 45%;
+    --bluegrass: 217 91% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(172 65% 45%), hsl(158 64% 52%));
+    --gradient-warm: linear-gradient(135deg, hsl(172 65% 45%), hsl(210 80% 65%));
+
+    --shadow-card: 0 4px 20px -4px hsl(172 65% 45% / 0.2);
+    --shadow-elevated: 0 10px 38px -10px hsl(172 65% 45% / 0.25);
+
+    --sidebar-background: 222 22% 14%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 172 65% 45%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 217 19% 27%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217 19% 27%;
+    --sidebar-ring: 172 65% 45%;
   }
 }
 
@@ -116,7 +118,7 @@
     @apply bg-background text-foreground;
     font-family: var(--font-body);
     font-size: 17px;
-    line-height: 1.6;
+    line-height: 1.65;
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
@@ -132,9 +134,6 @@
   }
   .gradient-cool {
     background: var(--gradient-cool);
-  }
-  .gradient-sunshine {
-    background: var(--gradient-sunshine);
   }
   .shadow-card {
     box-shadow: var(--shadow-card);

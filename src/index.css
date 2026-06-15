@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 170 30% 97%;
+    --foreground: 220 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    --primary: 168 65% 30%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 35 95% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 170 20% 93%;
+    --muted-foreground: 220 15% 40%;
+
+    --accent: 265 70% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 80% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 170 20% 88%;
+    --input: 170 20% 88%;
+    --ring: 168 65% 30%;
+
+    --radius: 1rem;
+
+    /* Custom tokens */
+    --coral: 5 85% 43%;
+    --coral-foreground: 0 0% 100%;
+    --mint: 160 50% 32%;
+    --mint-foreground: 0 0% 100%;
+    --lavender: 265 70% 43%;
+    --lavender-foreground: 0 0% 100%;
+    --sunshine: 42 95% 45%;
+    --sunshine-foreground: 0 0% 100%;
+    --sky: 200 80% 38%;
+    --sky-foreground: 0 0% 100%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(168 65% 30%), hsl(160 50% 32%));
+    --gradient-warm: linear-gradient(135deg, hsl(5 85% 43%), hsl(35 95% 50%));
+    --gradient-cool: linear-gradient(135deg, hsl(200 80% 38%), hsl(265 70% 40%));
+    --gradient-sunshine: linear-gradient(135deg, hsl(42 95% 45%), hsl(35 95% 50%));
+
+    --shadow-card: 0 4px 20px -4px hsl(168 65% 30% / 0.15);
+    --shadow-elevated: 0 8px 30px -6px hsl(168 65% 30% / 0.2);
+
+    --font-display: 'Nunito', sans-serif;
+    --font-body: 'Space Grotesk', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 25% 10%;
+    --foreground: 170 20% 95%;
+    --card: 220 25% 14%;
+    --card-foreground: 170 20% 95%;
+    --popover: 220 25% 14%;
+    --popover-foreground: 170 20% 95%;
+    --primary: 168 65% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 35 90% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 15% 60%;
+    --accent: 265 65% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 168 65% 38%;
+    --coral: 5 80% 40%;
+    --coral-foreground: 0 0% 100%;
+    --mint: 160 45% 30%;
+    --mint-foreground: 0 0% 100%;
+    --lavender: 265 60% 42%;
+    --lavender-foreground: 0 0% 100%;
+    --sunshine: 42 85% 42%;
+    --sunshine-foreground: 0 0% 100%;
+    --sky: 200 70% 36%;
+    --sky-foreground: 0 0% 100%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  .gradient-cool {
+    background: var(--gradient-cool);
+  }
+  .gradient-sunshine {
+    background: var(--gradient-sunshine);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}

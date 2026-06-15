@@ -1,0 +1,1 @@
+CREATE POLICY "No one can update badges" ON public.user_badges FOR UPDATE USING (false);
